@@ -32,7 +32,6 @@ def ask_dify(user_message: str, user_id: str) -> str:
         "inputs": {},
         "query": user_message,
         "response_mode": "blocking",
-        "conversation_id": "",
         "user": user_id,
     }
     response = requests.post(
